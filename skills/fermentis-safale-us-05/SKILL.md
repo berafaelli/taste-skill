@@ -54,3 +54,5 @@ US-05 é a definição de levedura "limpa" e neutra: produção muito baixa de �
 
 ## 8. Fontes e limitações
 Dados compilados via busca (WebSearch) e conhecimento técnico de cervejaria, sem fetch direto da página oficial (bloqueado neste ambiente). Antes de uso comercial, validar contra a ficha técnica oficial em https://fermentis.com/pt-br/produto/safale-us-05/ e contra o PDF "Beer Yeast Chart" da Fermentis (https://fermentis.com/wp-content/uploads/2021/06/Beer-Yeast-Chart.pdf).
+
+**Validação cruzada:** uma referência secundária multi-fabricante já existente no repositório berafaelli/brewing-skill (`resources/yeast-guide.md`) cita atenuação 73-81% e ABV tol. 11% para a US-05, faixas sobrepostas/próximas às desta ficha (78-82%, 9-10% ABV) — corroboração razoável, sem conflito relevante.

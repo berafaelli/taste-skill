@@ -53,3 +53,5 @@ S-23 é conhecida por sua versatilidade térmica: produz notas lager clássicas 
 
 ## 8. Fontes e limitações
 Dados compilados via busca (WebSearch) e conhecimento técnico de cervejaria, sem fetch direto da página oficial (bloqueado neste ambiente). Antes de uso comercial, validar contra a ficha técnica oficial em https://fermentis.com/pt-br/produto/saflager-s-23/ e contra o PDF "Beer Yeast Chart" da Fermentis (https://fermentis.com/wp-content/uploads/2021/06/Beer-Yeast-Chart.pdf).
+
+**Validação cruzada:** a referência secundária multi-fabricante do repositório berafaelli/brewing-skill (`resources/yeast-guide.md`) confirma atenuação 80-84% e floculação Alta para a S-23, consistente com esta ficha.

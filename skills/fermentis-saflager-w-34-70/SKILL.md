@@ -54,3 +54,5 @@ W-34/70 é a referência mundial de levedura lager "neutra e robusta": perfil mu
 
 ## 8. Fontes e limitações
 Dados compilados via busca (WebSearch) e conhecimento técnico de cervejaria, sem fetch direto da página oficial (bloqueado neste ambiente). Antes de uso comercial, validar contra a ficha técnica oficial em https://fermentis.com/pt-br/produto/saflager-w-34-70/ e contra o PDF "Beer Yeast Chart" da Fermentis (https://fermentis.com/wp-content/uploads/2021/06/Beer-Yeast-Chart.pdf).
+
+**Validação cruzada:** a referência secundária multi-fabricante do repositório berafaelli/brewing-skill (`resources/yeast-guide.md`) confirma atenuação 80-84% e floculação Alta para a W-34/70 — totalmente consistente com esta ficha, e é citada ali como a cepa lager seca mais popular do mundo, reforçando o consenso de mercado.

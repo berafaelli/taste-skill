@@ -54,3 +54,5 @@ S-189 entrega um perfil lager limpo e neutro, com baixa produção de ésteres e
 
 ## 8. Fontes e limitações
 Dados compilados via busca (WebSearch) e conhecimento técnico de cervejaria, sem fetch direto da página oficial (bloqueado neste ambiente). Antes de uso comercial, validar contra a ficha técnica oficial em https://fermentis.com/pt-br/produto/saflager-s-189/ e contra o PDF "Beer Yeast Chart" da Fermentis (https://fermentis.com/wp-content/uploads/2021/06/Beer-Yeast-Chart.pdf).
+
+**Validação cruzada:** a referência secundária multi-fabricante do repositório berafaelli/brewing-skill (`resources/yeast-guide.md`) confirma atenuação 80-84% para a S-189, com floculação "Alta" (vs. "Média-alta" aqui) — diferença mínima de classificação, sem conflito relevante.

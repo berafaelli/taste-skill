@@ -16,8 +16,8 @@ description: Ficha técnica e guia de uso prático da levedura Fermentis SafAle�
 ## 2. Ficha técnica
 | Parâmetro | Valor |
 |---|---|
-| Atenuação aparente | 68-72% (média) |
-| Floculação | Baixa a média (fontes divergem; forma névoa pulverulenta ao ressuspender, sem grumos) |
+| Atenuação aparente | 68-78% (fontes divergem — ver nota de validação cruzada na seção 8; tratar como faixa ampla até confirmação oficial) |
+| Floculação | Baixa a média (fontes divergem entre Baixa-Média e Média; forma névoa pulverulenta ao ressuspender, sem grumos) |
 | Faixa de temperatura de fermentação | 12-25°C (ideal: 15-20°C) |
 | Tolerância a álcool | até ~11,5% ABV |
 | Taxa de inoculação recomendada | 50-80 g/hl em fermentação primária; 2,5-5 g/hl em refermentação/condicionamento |
@@ -54,3 +54,5 @@ Cepa de fermentação vigorosa, com produção intensa de ésteres frutados (ban
 
 ## 8. Fontes e limitações
 Dados compilados via busca (WebSearch) e conhecimento técnico de cervejaria, sem fetch direto da página oficial (bloqueado neste ambiente). Antes de uso comercial, validar contra a ficha técnica oficial em https://fermentis.com/pt-br/produto/safale-t-58/ e contra o PDF "Beer Yeast Chart" da Fermentis (https://fermentis.com/wp-content/uploads/2021/06/Beer-Yeast-Chart.pdf).
+
+**Nota de validação cruzada (divergência real entre fontes):** a referência secundária multi-fabricante do repositório berafaelli/brewing-skill (`resources/yeast-guide.md`) lista a atenuação da T-58 como 74-78% e floculação "Média", em contraste com a faixa 68-72%/Baixa-média desta pesquisa via WebSearch. Como as duas fontes são independentes e divergem de forma real (não apenas arredondamento), a ficha técnica acima foi ajustada para refletir a faixa ampla 68-78% até validação contra a ficha oficial Fermentis. Este é, dentre os 21 produtos cobertos por esta coleção, o que apresenta maior incerteza de atenuação — recomenda-se confirmação direta na ficha oficial antes de uso comercial ou de cálculo preciso de FG-alvo.

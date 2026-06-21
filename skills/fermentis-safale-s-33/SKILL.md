@@ -53,3 +53,5 @@ S-33 entrega corpo e mouthfeel elevados, com atenuação relativamente baixa par
 
 ## 8. Fontes e limitações
 Dados compilados via busca (WebSearch) e conhecimento técnico de cervejaria, sem fetch direto da página oficial (bloqueado neste ambiente). Antes de uso comercial, validar contra a ficha técnica oficial em https://fermentis.com/pt-br/produto/safale-s-33/ e contra o PDF "Beer Yeast Chart" da Fermentis (https://fermentis.com/wp-content/uploads/2021/06/Beer-Yeast-Chart.pdf).
+
+**Validação cruzada:** a referência secundária multi-fabricante do repositório berafaelli/brewing-skill (`resources/yeast-guide.md`) confirma a atenuação 68-72% exatamente, mas classifica a floculação como "Low" em vez de "Média" — divergência provavelmente de critério subjetivo entre fontes (S-33 tem sedimentação "powdery", num meio-termo difícil de categorizar); a atenuação, que é o dado mais crítico para cálculo de FG, está corroborada.
